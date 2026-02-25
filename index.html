@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arka Library - Your Perfect Study Sanctuary</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-icon">
+                <i class="fas fa-book-reader"></i>
+            </div>
+            <div class="loading-text">Arka Library</div>
+            <div class="loading-subtitle">Your Perfect Study Sanctuary</div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-progress"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fas fa-book-reader"></i>
+                Arka Library
+            </a>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#amenities">Amenities</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="floating-icons icon-1"><i class="fas fa-book"></i></div>
+        <div class="floating-icons icon-2"><i class="fas fa-coffee"></i></div>
+        <div class="floating-icons icon-3"><i class="fas fa-wifi"></i></div>
+        <div class="floating-icons icon-4"><i class="fas fa-newspaper"></i></div>
+        
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Arka Library</h1>
+            <p class="hero-subtitle">Your Perfect Study Sanctuary</p>
+            <p class="hero-description">
+                Experience the ultimate peaceful study environment with modern amenities, 
+                comfortable AC seating, and everything you need for focused learning.
+            </p>
+            <div class="cta-buttons">
+                <a href="#services" class="btn btn-primary">
+                    <i class="fas fa-compass"></i>
+                    Explore Services
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    <i class="fas fa-map-marker-alt"></i>
+                    Visit Us Today
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Our Premium Services</h2>
+                <p>Everything you need for the perfect study experience in a peaceful environment</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-chair"></i>
+                    </div>
+                    <h3>Premium AC Seating</h3>
+                    <p>Comfortable ergonomic chairs in fully air-conditioned rooms. Perfect temperature control for long study sessions with proper back support and spacious desks.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-volume-mute"></i>
+                    </div>
+                    <h3>Silent Study Zones</h3>
+                    <p>Dedicated quiet areas designed for focused studying. Noise-controlled environment ensures maximum concentration for serious learners and exam preparation.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-archive"></i>
+                    </div>
+                    <h3>Personal Book Storage</h3>
+                    <p>Secure lockers and storage spaces for your personal books and study materials. Keep your belongings safe while you focus on your studies.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-newspaper"></i>
+                    </div>
+                    <h3>Daily Newspapers</h3>
+                    <p>Fresh daily newspapers in both Hindi and English. Stay updated with current affairs, competitive exam news, and general knowledge while taking study breaks.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Magazine Collection</h3>
+                    <p>Wide variety of educational magazines, competitive exam guides, and general interest publications. Perfect for expanding knowledge beyond textbooks.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <div class="service-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3>Extended Hours</h3>
+                    <p>Open from early morning to late evening. Flexible timing to accommodate different study schedules, early birds, and night owls alike.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="section amenities" id="amenities">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Modern Amenities</h2>
+                <p>Comfort and convenience for the perfect study environment</p>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-card fade-in">
+                    <div class="amenity-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h4>Air Conditioning</h4>
+                    <p>Climate-controlled environment for year-round comfort</p>
+                </div>
+                <div class="amenity-card fade-in">
+                    <div class="amenity-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h4>Free High-Speed WiFi</h4>
+                    <p>Unlimited internet access for research and online studies</p>
+                </div>
+                <div class="amenity-card fade-in">
+                    <div class="amenity-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <h4>Hot & Cold Water</h4>
+                    <p>Water dispensers available throughout the facility</p>
+                </div>
+                <div class="amenity-card fade-in">
+                    <div class="amenity-icon">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h4>Optimal Lighting</h4>
+                    <p>Eye-friendly LED lighting designed for reading</p>
+                </div>
+                <div class="amenity-card fade-in">
+                    <div class="amenity-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Secure Environment</h4>
+                    <p>CCTV monitoring and secure access for safety</p>
+                </div>
+                <div class="amenity-card fade-in">
+                    <div class="amenity-icon">
+                        <i class="fas fa-restroom"></i>
+                    </div>
+                    <h4>Clean Restrooms</h4>
+                    <p>Well-maintained washroom facilities</p>
+                </div>
+                <div class="amenity-card fade-in">
+                    <div class="amenity-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h4>Parking Space</h4>
+                    <p>Convenient parking for bikes and cars</p>
+                </div>
+                <div class="amenity-card fade-in">
+                    <div class="amenity-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h4>Refreshment Area</h4>
+                    <p>Designated space for snacks and beverages</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Our Study Spaces</h2>
+                <p>Take a look at our modern, comfortable study facilities</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    <!-- <i class="fas fa-desktop"></i> -->
+                     <img src="https://content.jdmagicbox.com/comp/kota-rajasthan/p1/9999px744.x744.230911192157.t3p1/catalogue/galav-library-kota-rajasthan-libraries-bmybe3dp47.jpg" alt="">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h4>Main Study Hall</h4>
+                            <p>Spacious AC study area with individual desks</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <!-- <i class="fas fa-users"></i> -->
+                     <img src="https://www.naukri.com/campus/career-guidance/wp-content/uploads/2024/01/group-discussion-gd-topics.jpg" alt="">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h4>Group Study Room</h4>
+                            <p>Collaborative spaces for group discussions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <!-- <i class="fas fa-book-reader"></i> -->
+                     <img src="https://content.jdmagicbox.com/comp/bhopal/g7/0755px755.x755.240507023857.y8g7/catalogue/city-library-jahangirabad-bhopal-libraries-6s3u7cnfk7.jpg" alt="">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h4>Reading Corner</h4>
+                            <p>Comfortable seating for newspapers and magazines</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <!-- <i class="fas fa-archive"></i> -->
+                      <img src="https://images.prismic.io/wellcomecollection/0e88bfa3-d3ad-4dde-9527-4f37759aba40_EP_001429_020_Full.jpg?auto=format,compress" alt="">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h4>Storage Lockers</h4>
+                            <p>Personal lockers for books and belongings</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <!-- <i class="fas fa-coffee"></i> -->
+                     <img src="https://t4.ftcdn.net/jpg/02/74/99/21/360_F_274992194_1MDSPiaalQe5Rx26IotuQ0j4TieiMROE.jpg" alt="">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h4>Break Area</h4>
+                            <p>Relaxation space with refreshments</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <!-- <i class="fas fa-door-open"></i> -->
+                     <img src="https://s.alicdn.com/@sc04/kf/Ab57a0e7cbc9943cf91d9290b243bd159f/Home-Office-Furniture-XD1-PRO-Game-Desk-Height-Adjustable-1.6m-1.8m-Large-Size-Desk-Ergonomic-Esports-Table-Gaming-Desk.jpg" alt="">
+                    <div class="gallery-overlay">
+                        <div class="gallery-text">
+                            <h4>Reception Area</h4>
+                            <p>Welcome desk with information and assistance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item fade-in">
+                    <span class="stat-number" data-target="150">0</span>
+                    <div class="stat-label">Seating Capacity</div>
+                </div>
+                <div class="stat-item fade-in">
+                    <span class="stat-number" data-target="16">0</span>
+                    <div class="stat-label">Daily Hours</div>
+                </div>
+                <div class="stat-item fade-in">
+                    <span class="stat-number" data-target="500">0</span>
+                    <div class="stat-label">Happy Students</div>
+                </div>
+                <div class="stat-item fade-in">
+                    <span class="stat-number" data-target="3">0</span>
+                    <div class="stat-label">Years of Service</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-title fade-in">
+                <h2>Visit Arka Library</h2>
+                <p>Find us and start your perfect study journey today</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info slide-left">
+                    <h3>Contact Information</h3>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div class="contact-details">
+                            <h4>Address</h4>
+                            <p>Hno-169, near Lenskart shop, <br>Samanvay Nagar, Awadhpuri<br> Bhopal, Madhya Pradesh</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div class="contact-details">
+                            <h4>Phone</h4>
+                            <p>+91 62639 07438<br>+91 62639 07438</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div class="contact-details">
+                            <h4>Email</h4>
+                            <p>info@arkalibrary.com<br>support@arkalibrary.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div class="contact-details">
+                            <h4>Timing</h4>
+                            <p>Monday - Sunday<br>6:00 AM - 10:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="map-container" style="max-width: 100%; margin: 20px 0; border-radius: 12px; overflow: hidden;">
+  <h3 style="font-size: 1.5rem; margin-bottom: 10px;">📍 Find Us Here</h3>
+  <div class="map-placeholder" style="position: relative; width: 100%; height: 0; padding-bottom: 56.25%;">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.3794504485545!2d77.48389217561703!3d23.22927517902944!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c419144e5903f%3A0xa3c80f2a988c4df9!2s169%2FA%2C%20Samanvay%20Nagar%2C%20Awadhpuri%2C%20Bhopal%2C%20Madhya%20Pradesh%20462021!5e0!3m2!1sen!2sin!4v1753052712098!5m2!1sen!2sin" 
+      width="100%" 
+      height="100%" 
+      style="position: absolute; top: 0; left: 0; border:0;" 
+      allowfullscreen="" 
+      loading="lazy" 
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+  <p style="margin-top: 10px;">
+    Address: <strong>H.No-169/A, Samanvay Nagar, Awadhpuri, Bhopal, Madhya Pradesh 462021</strong><br />
+    Easily accessible by public transport. Ample parking available.
+  </p>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Arka Library</h3>
+                    <p>Your perfect study sanctuary offering peaceful environment, modern amenities, and everything you need for focused learning. Join hundreds of successful students who have made Arka Library their study home.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#amenities">Amenities</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Our Services</h3>
+                    <ul>
+                        <li><a href="#">AC Study Spaces</a></li>
+                        <li><a href="#">Book Storage</a></li>
+                        <li><a href="#">Daily Newspapers</a></li>
+                        <li><a href="#">Magazines</a></li>
+                        <li><a href="#">Free WiFi</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-phone"></i> +91 62639 07438</p>
+                    <p><i class="fas fa-envelope"></i> info@arkalibrary.com</p>
+                    <p><i class="fas fa-clock"></i> 6:00 AM - 10:00 PM</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Awadhpuri Bhopal, Madhya Pradesh</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Arka Library. All rights reserved. | Designed by Divyanshu / Mr.Dev</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Button -->
+    <a href="tel:+9162639 07438" class="fab">
+        <i class="fas fa-phone"></i>
+    </a>
+<script src="script.js"></script>
+</body>
+</html>
